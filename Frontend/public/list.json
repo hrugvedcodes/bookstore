@@ -1,0 +1,162 @@
+[
+  {
+    "id": 1,
+    "name": "Mystery Tales",
+    "title": "Dive into the thrilling world of unsolved secrets and hidden adventures.",
+    "price": 0,
+    "category": "Free",
+    "image": "https://img.freepik.com/free-vector/flat-design-mystery-book-cover_23-2149240790.jpg"
+  },
+  {
+    "id": 2,
+    "name": "Fantasy World",
+    "title": "Experience magical lands filled with dragons, kingdoms and ancient legends.",
+    "price": 199,
+    "category": "Fantasy",
+    "image": "https://img.freepik.com/free-vector/fantasy-book-cover-design_23-2149264374.jpg"
+  },
+  {
+    "id": 3,
+    "name": "Science Explorer",
+    "title": "A journey through scientific wonders that shaped the world today.",
+    "price": 149,
+    "category": "Science",
+    "image": "https://img.freepik.com/free-vector/flat-science-book-cover_23-2149232709.jpg"
+  },
+  {
+    "id": 4,
+    "name": "Romantic Stories",
+    "title": "A collection of beautiful love stories from around the world.",
+    "price": 0,
+    "category": "Free",
+    "image": "https://img.freepik.com/free-vector/romance-book-cover-flat-design_23-2149231020.jpg"
+  },
+  {
+    "id": 5,
+    "name": "Adventure Quest",
+    "title": "Embark on epic quests filled with action and extraordinary challenges.",
+    "price": 249,
+    "category": "Adventure",
+    "image": "https://img.freepik.com/free-vector/adventure-book-cover-flat-illustration_23-2149220219.jpg"
+  },
+  {
+    "id": 6,
+    "name": "Kids Learning Book",
+    "title": "Colorful learning activities designed specially for kids.",
+    "price": 0,
+    "category": "Kids",
+    "image": "https://img.freepik.com/free-vector/kids-education-book-cover-template_23-2149236531.jpg"
+  },
+  {
+    "id": 7,
+    "name": "Music Legends",
+    "title": "The hidden journey behind legendary musicians you love.",
+    "price": 299,
+    "category": "Music",
+    "image": "https://img.freepik.com/free-vector/music-book-cover-template_23-2149268378.jpg"
+  },
+  {
+    "id": 8,
+    "name": "History of Civilizations",
+    "title": "Discover ancient cultures and kingdoms that shaped humanity.",
+    "price": 175,
+    "category": "History",
+    "image": "https://img.freepik.com/free-vector/history-book-cover-design_23-2149258138.jpg"
+  },
+  {
+    "id": 9,
+    "name": "Motivation & Growth",
+    "title": "Learn proven methods to build a powerful growth mindset.",
+    "price": 120,
+    "category": "Self-Help",
+    "image": "https://img.freepik.com/free-vector/self-help-book-cover-template_23-2149268398.jpg"
+  },
+  {
+    "id": 10,
+    "name": "Digital Marketing Guide",
+    "title": "Your complete guide to online branding and social media strategies.",
+    "price": 180,
+    "category": "Business",
+    "image": "https://img.freepik.com/free-vector/digital-marketing-book-cover_23-2149218350.jpg"
+  },
+  {
+    "id": 11,
+    "name": "AI Revolution",
+    "title": "Understand how artificial intelligence is reshaping industries.",
+    "price": 210,
+    "category": "Technology",
+    "image": "https://img.freepik.com/free-vector/ai-book-cover-concept_23-2149260956.jpg"
+  },
+  {
+    "id": 12,
+    "name": "Cooking for Beginners",
+    "title": "Delicious recipes curated for new home cooks.",
+    "price": 90,
+    "category": "Cooking",
+    "image": "https://img.freepik.com/free-vector/cooking-book-cover-template_23-2149284934.jpg"
+  },
+  {
+    "id": 13,
+    "name": "Mindfulness Daily",
+    "title": "Discover peace through mindful habits and meditation.",
+    "price": 130,
+    "category": "Wellness",
+    "image": "https://img.freepik.com/free-vector/meditation-book-cover-flat-design_23-2149268932.jpg"
+  },
+  {
+    "id": 14,
+    "name": "Art & Creativity",
+    "title": "A journey into creativity and imagination through art.",
+    "price": 150,
+    "category": "Art",
+    "image": "https://img.freepik.com/free-vector/art-book-cover-template_23-2149268864.jpg"
+  },
+  {
+    "id": 15,
+    "name": "Space Odyssey",
+    "title": "Explore galaxies, stars and mysteries of the cosmos.",
+    "price": 0,
+    "category": "Free",
+    "image": "https://img.freepik.com/free-vector/space-book-cover-design_23-2149249552.jpg"
+  },
+  {
+    "id": 16,
+    "name": "Horror Nights",
+    "title": "Terrifying tales that will keep you awake all night.",
+    "price": 110,
+    "category": "Horror",
+    "image": "https://img.freepik.com/free-vector/horror-book-cover-template_23-2149268389.jpg"
+  },
+  {
+    "id": 17,
+    "name": "Programming Basics",
+    "title": "Learn coding fundamentals with real-world examples.",
+    "price": 199,
+    "category": "Programming",
+    "image": "https://img.freepik.com/free-vector/coding-book-cover-design_23-2149268232.jpg"
+  },
+  {
+    "id": 18,
+    "name": "Entrepreneur Mindset",
+    "title": "Transform your ideas into business opportunities.",
+    "price": 170,
+    "category": "Business",
+    "image": "https://img.freepik.com/free-vector/business-book-cover-template_23-2149268853.jpg"
+  },
+  {
+    "id": 19,
+    "name": "Travel Stories",
+    "title": "Inspiring stories and memories from travelers worldwide.",
+    "price": 0,
+    "category": "Free",
+    "image": "https://img.freepik.com/free-vector/travel-book-cover-template_23-2149268230.jpg"
+  },
+  {
+    "id": 20,
+    "name": "Healthy Living",
+    "title": "Your go-to guide for fitness, nutrition and healthy habits.",
+    "price": 160,
+    "category": "Health",
+    "image": "https://img.freepik.com/free-vector/health-book-cover-design_23-2149251824.jpg"
+  }
+]

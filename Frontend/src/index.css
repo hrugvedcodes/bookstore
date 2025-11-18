@@ -1,0 +1,25 @@
+/* 1️⃣ FONT IMPORTS MUST BE FIRST */
+
+/* Logo font — Bebas Neue */
+@import url('https://fonts.googleapis.com/css2?family=Bebas+Neue&display=swap');
+
+/* Body/UI font — Poppins */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&display=swap');
+
+/* 2️⃣ TAILWIND */
+@import "tailwindcss";
+@import "slick-carousel/slick/slick.css";
+@import "slick-carousel/slick/slick-theme.css";
+
+/* 3️⃣ PLUGINS */
+@plugin "daisyui";
+
+/* 4️⃣ CUSTOM FONT CLASSES */
+.font-logo {
+  font-family: 'Bebas Neue', sans-serif;
+  letter-spacing: 1.5px;
+}
+
+.font-body {
+  font-family: 'Poppins', sans-serif;
+}
